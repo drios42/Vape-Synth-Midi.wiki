@@ -1,21 +1,17 @@
 # Vape Synth Midi Version
 
 ## Overview
-This project uses a repurposed Nexbar vape case and battery and 
+NOTE: Breadboard this circuit first! Test code and components before building.
 
-NOTE: breadboard this circuit first!
+Project uses [Seeed Studio Xiao esp32-s3](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) , [Seeed Xiao product link](https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?srsltid=AfmBOopTQBbJ_6q1cNvJymj4QpclGUapOVXju2vBNpZNIakrPOfaZMY1) and discarded/ resused Nexbar vape 
 
-USE [Xiao esp32-s3](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) , [Seeed Xiao product link](https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?srsltid=AfmBOopTQBbJ_6q1cNvJymj4QpclGUapOVXju2vBNpZNIakrPOfaZMY1)
-NEXBAR 
-
-Current Dependencies Issues: 
-(requires downgrading for now) Use Arduino IDE:
+Current Version of Code has Dependency Issues and requires **downgrading** for now.
+Use Arduino IDE (all defs and libraries available from Arduino Board Manager and Library Manager):
 esp32 3.3.0 board definition
 NimBLE-Arduino library  version 1.4.3
 ESP32-BLE-MIDI library version 0.3.2
 
-Documentation and 3d Print files can be found on the project Github Repo:
-https://github.com/drios42/Vape-Synth-Midi
+Documentation and 3d Print files can be found on the project [Github Repo](https://github.com/drios42/Vape-Synth-Midi)
 
 Seeed Studio Getting Started with Xiao esp32
 https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/
@@ -23,11 +19,20 @@ https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/
 ESP32 Board json file
 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 
-
-
 ## 3D Print Jig
+Documentation and 3d Print files can be found on the project Github Repo.
+https://github.com/drios42/Vape-Synth-Midi/tree/main/3DmodelsForHolding
 
-## Assembly
+## Prep / Disassembly
+Use gloves for hand protection, have trash and cleaning supplies handy. Vape should NOT be plugged into usb.
+
+By hand or with the aid of a vise or plier, carefully wiggle the mouthpiece free from the body of the vape. Take your time, try not to puncture any parts. Once mouth piece is loose, carefully remove nicotine cartridge, battery, battery / circuit housing.  You may need to push from the bottom opening of the vape to get the circuit housing out.
+
+Carefully separate and throw away nicotine cartridge. Remove heating element, cut one wire at a time if needed. 
+
+Carefully separate battery from base if it is taped or glued down.  Cut battery wires one at a time from the charge board. Cut so that the wires are still connected to the battery and as long as possible.  Use tape to keep wires separate and shielded from accidentally shorting or conducting to anything else.
+
+Separate silicone stopper/gasket. Clean and wash the stopper/gasket, vape mouth piece, and vape body. Dish soap rinse, or dishwasher cycle should be ok. Use pipe cleaner for gasket interior
 
 ## Microcontroller Wiring
 
