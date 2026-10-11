@@ -34,6 +34,15 @@ Carefully separate battery from base if it is taped or glued down.  Cut battery 
 
 Separate silicone stopper/gasket. Clean and wash the stopper/gasket, vape mouth piece, and vape body. Dish soap rinse, or dishwasher cycle should be ok. Use pipe cleaner for gasket interior
 
+Insert 3d print to make sure it fits.  Use hole punch to make 2 holes in the vape body. Make sure holes are not covered up by 3D print (centered holes should be ok)
+
 ## Microcontroller Wiring
+Solder all wires to the Xiao esp32-s3
+Use (28 AWG gauge) 
+Pay attention to whether wires should stick out of the TOP or BOTTOM, this will affect the fit of your components later
+Make sure wires are long enough to reach outside of the vape comfortably
+Label each of the wires so that you know their functions and components
+Refer to [Chart for wire direction](https://docs.google.com/document/d/17-kxTrqKM7xfQOrtnS4WVopVXTvpzhY0GELVE2lFOTg/edit?tab=t.0#heading=h.n582k7zbfxui),
+Attach antenna to Xiao
 
 ## Code and Dependency Downgrading
