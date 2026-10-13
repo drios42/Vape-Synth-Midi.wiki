@@ -1,5 +1,7 @@
 # Vape Synth Midi Version
 
+[WIP Link to google doc](https://docs.google.com/document/d/17-kxTrqKM7xfQOrtnS4WVopVXTvpzhY0GELVE2lFOTg/edit?usp=sharing)
+
 ## Overview
 NOTE: Breadboard this circuit first! Test code and components before building.
 
@@ -32,7 +34,8 @@ Carefully separate and throw away nicotine cartridge. Remove heating element, cu
 
 Carefully separate battery from base if it is taped or glued down.  Cut battery wires one at a time from the charge board. Cut so that the wires are still connected to the battery and as long as possible.  Use tape to keep wires separate and shielded from accidentally shorting or conducting to anything else.
 
-Separate silicone stopper/gasket. Clean and wash the stopper/gasket, vape mouth piece, and vape body. Dish soap rinse, or dishwasher cycle should be ok. Use pipe cleaner for gasket interior
+Separate silicone stopper/gasket. Clean and wash the stopper/gasket, vape mouth piece, and vape body. Dish soap rinse, or dishwasher cycle should be ok. Use pipe cleaner for gasket interior.
+
 <img width="403" height="302" alt="PXL_20260903_192203592" src="https://github.com/user-attachments/assets/6e64717a-a1c3-45d5-b1f3-ab6605b2626a" />
 <img width="302" height="403" alt="PXL_20260903_205413734" src="https://github.com/user-attachments/assets/170b80e0-fd97-47a3-bd8b-750a93671607" />
 
@@ -40,25 +43,32 @@ Insert 3d print to make sure it fits.  Use hole punch to make 2 holes in the vap
 
 ## Microcontroller Wiring
 Solder all wires to the Xiao esp32-s3
-Use (28 AWG gauge) 
-Pay attention to whether wires should stick out of the TOP or BOTTOM, this will affect the fit of your components inside the 3D printed jig.
+Use 28 AWG gauge wire. Make sure wires are long enough to reach outside of the vape comfortably.
 
-Make sure wires are long enough to reach outside of the vape comfortably
+Solder red and black wire to the battery charge pads on the bottom of the Xiao
+
+Next solder the I/O Pins. Pay attention to whether wires should stick out of the TOP or BOTTOM, this will affect the fit of your components inside the 3D printed jig.
 
 Label each of the wires so that you know their functions and components
 
 Refer to [Chart for wire direction](https://docs.google.com/document/d/17-kxTrqKM7xfQOrtnS4WVopVXTvpzhY0GELVE2lFOTg/edit?tab=t.0#heading=h.n582k7zbfxui), or images.
-<img width="1542" height="2048" alt="IMG_20260831_145432" src="https://github.com/user-attachments/assets/4dafb859-dd63-4269-9a7e-9bbf993a2144" />
-<img width="1542" height="2048" alt="IMG_20260831_145438" src="https://github.com/user-attachments/assets/eb5f2581-cc4f-4b35-a82c-fd58df6e6442" />
 
-
+<img width="385" height="512" alt="IMG_20260831_145432" src="https://github.com/user-attachments/assets/4dafb859-dd63-4269-9a7e-9bbf993a2144" />
+<img width="385" height="512" alt="IMG_20260831_145438" src="https://github.com/user-attachments/assets/eb5f2581-cc4f-4b35-a82c-fd58df6e6442" />
 
 Attach antenna to Xiao
 
-
-
+Attach Xiao GND to all other ground (except battery) 
 
 Solder Sensor Wires
+
+Prepare buttons.  Glue buttons to board. 4 big buttons for the notes.  1 small button for the reset and calibration.
+
+Connect a pair note button's GND to each other and to one GND wire
+
+
+
+Test mouthpiece fit.
 
 ## Code and Dependency Downgrading
 Upload code before fully assembling as you may need to restart or reboot the Xiao.
