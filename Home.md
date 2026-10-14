@@ -39,7 +39,7 @@ Carefully separate and throw away nicotine cartridge. Remove heating element, cu
 
 Carefully separate battery from base if it is taped or glued down.  Cut battery wires one at a time from the charge board. Cut so that the wires are still connected to the battery and as long as possible.  Use tape to keep wires separate and shielded from accidentally shorting or conducting to anything else.
 
-Separate silicone stopper/gasket. Clean and wash the stopper/gasket, vape mouth piece, and vape body. Dish soap rinse, or dishwasher cycle should be ok. Use pipe cleaner for gasket interior.
+Separate silicone gasket. Clean and wash the gasket, vape mouth piece, and vape body. Dish soap rinse, or a few dishwasher cycles should be ok. Use pipe cleaner for gasket interior.
 
 <img width="403" height="302" alt="PXL_20260903_192203592" src="https://github.com/user-attachments/assets/6e64717a-a1c3-45d5-b1f3-ab6605b2626a" />
 <img width="302" height="403" alt="PXL_20260903_205413734" src="https://github.com/user-attachments/assets/170b80e0-fd97-47a3-bd8b-750a93671607" />
@@ -95,7 +95,9 @@ GND | GPIO and HX710B Sensor Grounds | Black | Bottom
 GPIO 7   (D8) | HX710B Sensor SCK | Yellow | Top
 GPIO 44  (D7) | HX710B Sensor OUT | Green | Bottom
 
-After soldering, fit the sensor nozzle into the silicone stopper/gasket nozzle and fit it into the mouth piece.
+After soldering, fit the sensor nozzle into the silicone gasket nozzle and fit it into the mouth piece.
+<img width="605" height="620" alt="PXL_20261014_205954070" src="https://github.com/user-attachments/assets/2753b48c-904b-4ba6-9dd6-147cc0c8183e" />
+<img width="605" height="620" alt="PXL_20261014_210022490" src="https://github.com/user-attachments/assets/ac55c5b3-27e3-488b-bf79-9e20861b5866" />
 
 <img width="604" height="806" alt="PXL_20260903_221100253" src="https://github.com/user-attachments/assets/8ba11c06-689e-43d7-88b2-fbeb275d111a" />
 <img width="604" height="806" alt="PXL_20260903_221158905" src="https://github.com/user-attachments/assets/c1b5c4fb-d4f1-4f92-9ad1-19b38a854d88" />
@@ -103,7 +105,6 @@ After soldering, fit the sensor nozzle into the silicone stopper/gasket nozzle a
 Prepare buttons.  Glue buttons to the outside of the vape. 4 big buttons for the notes.  1 small button (center) for the reset and calibration.
 
 Connect a pair of note button's GND to each other and to one GND wire
-
 
 Test mouthpiece fit.
 
