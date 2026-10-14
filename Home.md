@@ -59,15 +59,15 @@ PINOUT LABEL | VAPE Function | Wire Color | Wire location on Xiao
 -- | -- | -- | --
 Battery - | Lipo Battery negative | Black | Bottom
 Battery + | Lipo Battery positive | Red | Bottom
-GND | All GPIO Grounds | Black | Bottom
-3.3v Out | Sensor Vcc | Orange | Bottom
+GND | GPIO and HX710B Sensor Grounds | Black | Bottom
+3.3v Out | HX710B Sensor Vcc | Orange | Bottom
 GPIO1    (D0) | Note button | Orange | Top
 GPIO2    (D1) | Note button | Blue | Top
 GPIO3    (D2) | Note button | White | Bottom
 GPIO4    (D3) | Reset / sleep | Green | Bottom
 GPIO5    (D4) | Note button | Brown | Bottom
-GPIO 7   (D8) | Sensor SCK | Yellow | Top
-GPIO 44  (D7) | Sensor OUT | Green | Bottom
+GPIO 7   (D8) | HX710B Sensor SCK | Yellow | Top
+GPIO 44  (D7) | HX710B Sensor OUT | Green | Bottom
 
 </div></b>
 
@@ -86,7 +86,6 @@ Solder Sensor Wires
 Prepare buttons.  Glue buttons to board. 4 big buttons for the notes.  1 small button for the reset and calibration.
 
 Connect a pair note button's GND to each other and to one GND wire
-
 
 
 Test mouthpiece fit.
