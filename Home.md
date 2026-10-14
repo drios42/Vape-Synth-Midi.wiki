@@ -73,22 +73,40 @@ GPIO 44  (D7) | HX710B Sensor OUT | Green | Bottom
 
 Label or color code each of the wires so that you know their functions and components
 
+<img width="386" height="512" alt="IMG_20260904_105137 (1)" src="https://github.com/user-attachments/assets/2bb06c00-0710-4c9c-aaa3-913128f25931" />
+<img width="386" height="512" alt="IMG_20260904_105137" src="https://github.com/user-attachments/assets/c0b181ba-43c6-4b67-9026-47394af49ac8" />
 
-<img width="385" height="512" alt="IMG_20260831_145432" src="https://github.com/user-attachments/assets/4dafb859-dd63-4269-9a7e-9bbf993a2144" />
-<img width="385" height="512" alt="IMG_20260831_145438" src="https://github.com/user-attachments/assets/eb5f2581-cc4f-4b35-a82c-fd58df6e6442" />
+Attach antenna to Xiao.
 
-Attach antenna to Xiao
+Solder Xiao GND wire to all other ground (except battery).  The Xiao GND wire is soldered to a strip of copper tape. Four loose wires are also soldered to the same copper tape strip as shown in the image below.  You can tape over the solder joints with more copper tape. Once done, be sure to insulate the copper tape with kapton tape or electrical tape. 
 
-Attach Xiao GND to all other ground (except battery) 
+3 of the loose wires will go to the instrument buttons
+1 of the loose wires will go to the HX710B Sensor GND
 
-Solder Sensor Wires
+<img width="1152" height="864" alt="Written Instructions _ Notes - 2026" src="https://github.com/user-attachments/assets/d395f4f7-f353-46fb-ade5-673b66251bc5" />
 
-Prepare buttons.  Glue buttons to board. 4 big buttons for the notes.  1 small button for the reset and calibration.
+Solder Sensor Wires according to the chart
 
-Connect a pair note button's GND to each other and to one GND wire
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-15fe57af-7fff-ee47-12b9-035f09d74be7"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">This chart use </span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">GPIO Labelling</span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> (brown labels in the diagram, not the D pins)</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+PINOUT LABEL | VAPE Function | Wire Color | Wire location on Xiao
+-- | -- | -- | --
+GND | GPIO and HX710B Sensor Grounds | Black | Bottom
+3.3v Out | HX710B Sensor Vcc | Orange | Bottom
+GPIO 7   (D8) | HX710B Sensor SCK | Yellow | Top
+GPIO 44  (D7) | HX710B Sensor OUT | Green | Bottom
+
+After soldering, fit the sensor nozzle into the silicone stopper/gasket nozzle and fit it into the mouth piece.
+
+<img width="604" height="806" alt="PXL_20260903_221100253" src="https://github.com/user-attachments/assets/8ba11c06-689e-43d7-88b2-fbeb275d111a" />
+<img width="604" height="806" alt="PXL_20260903_221158905" src="https://github.com/user-attachments/assets/c1b5c4fb-d4f1-4f92-9ad1-19b38a854d88" />
+
+Prepare buttons.  Glue buttons to the outside of the vape. 4 big buttons for the notes.  1 small button (center) for the reset and calibration.
+
+Connect a pair of note button's GND to each other and to one GND wire
 
 
 Test mouthpiece fit.
 
 ## Code and Dependency Downgrading
 Upload code before fully assembling as you may need to restart or reboot the Xiao.
+
