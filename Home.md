@@ -3,9 +3,14 @@
 [WIP Link to google doc](https://docs.google.com/document/d/17-kxTrqKM7xfQOrtnS4WVopVXTvpzhY0GELVE2lFOTg/edit?usp=sharing)
 
 ## Overview
-NOTE: Breadboard this circuit first! Test code and components before building.
+NOTE: It is highly recommended that you get spare parts and breadboard this circuit first! Test code and components before building. Work with a template, work with friends.  
 
-Project uses [Seeed Studio Xiao esp32-s3](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) , [Seeed Xiao product link](https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?srsltid=AfmBOopTQBbJ_6q1cNvJymj4QpclGUapOVXju2vBNpZNIakrPOfaZMY1) and discarded/ resused Nexbar vape 
+Project uses: 
+- [Seeed Studio Xiao esp32-s3](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/)
+- [Seeed Xiao product link](https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?srsltid=AfmBOopTQBbJ_6q1cNvJymj4QpclGUapOVXju2vBNpZNIakrPOfaZMY1)
+- [HX710B Air pressure sensor](https://www.aliexpress.us/item/3256809895488681.html?gatewayAdapt=glo2usa4itemAdapt)
+- [28 AWG gauge stranded flexible wire](https://www.amazon.com.au/DEKIEVALE-Stranded-Spool-16-5ft-Colors/dp/B0D2P1SJKJ?th=1)
+- Discarded or reused Nexbar vape.
 
 Current Version of Code has Dependency Issues and requires **downgrading** for now.
 Use Arduino IDE (all defs and libraries available from Arduino Board Manager and Library Manager):
@@ -25,7 +30,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 Documentation and 3d Print files can be found on the project Github Repo.
 https://github.com/drios42/Vape-Synth-Midi/tree/main/3DmodelsForHolding
 
-## Prep / Disassembly
+## Vape Prep / Disassembly
 Use gloves for hand protection, have trash and cleaning supplies handy. Vape should NOT be plugged into usb.
 
 By hand or with the aid of a vise or plier, carefully wiggle the mouthpiece free from the body of the vape. Take your time, try not to puncture any parts. Once mouth piece is loose, carefully remove nicotine cartridge, battery, battery / circuit housing.  You may need to push from the bottom opening of the vape to get the circuit housing out.
@@ -42,16 +47,32 @@ Separate silicone stopper/gasket. Clean and wash the stopper/gasket, vape mouth 
 Insert 3d print to make sure it fits.  Use hole punch to make 2 holes in the vape body. Make sure holes are not covered up by 3D print (centered holes should be ok)
 
 ## Microcontroller Wiring
-Solder all wires to the Xiao esp32-s3
-Use 28 AWG gauge wire. Make sure wires are long enough to reach outside of the vape comfortably.
+All wires will be soldered to the Xiao esp32-s3
+Use 28 AWG gauge stranded flexible wire . Make sure wires are long enough to reach outside of the vape comfortably.
 
-Solder red and black wire to the battery charge pads on the bottom of the Xiao
+Solder red and black wire to the battery charge pads on the bottom of the Xiao.
 
-Next solder the I/O Pins. Pay attention to whether wires should stick out of the TOP or BOTTOM, this will affect the fit of your components inside the 3D printed jig.
+Next solder wires to the I/O Pins. Pay attention to whether wires should stick out of the TOP or BOTTOM, this will affect the fit of your components inside the 3D printed jig. Try to label or color code the wires so that you know whether to attach to buttons or the sensor.
 
-Label each of the wires so that you know their functions and components
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-15fe57af-7fff-ee47-12b9-035f09d74be7"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">This chart use </span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">GPIO Labelling</span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> (brown labels in the diagram, not the D pins)</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+PINOUT LABEL | VAPE Function | Wire Color | Wire location on Xiao
+-- | -- | -- | --
+Battery - | Lipo Battery negative | Black | Bottom
+Battery + | Lipo Battery positive | Red | Bottom
+GND | All GPIO Grounds | Black | Bottom
+3.3v Out | Sensor Vcc | Orange | Bottom
+GPIO1    (D0) | Note button | Orange | Top
+GPIO2    (D1) | Note button | Blue | Top
+GPIO3    (D2) | Note button | White | Bottom
+GPIO4    (D3) | Reset / sleep | Green | Bottom
+GPIO5    (D4) | Note button | Brown | Bottom
+GPIO 7   (D8) | Sensor SCK | Yellow | Top
+GPIO 44  (D7) | Sensor OUT | Green | Bottom
 
-Refer to [Chart for wire direction](https://docs.google.com/document/d/17-kxTrqKM7xfQOrtnS4WVopVXTvpzhY0GELVE2lFOTg/edit?tab=t.0#heading=h.n582k7zbfxui), or images.
+</div></b>
+
+Label or color code each of the wires so that you know their functions and components
+
 
 <img width="385" height="512" alt="IMG_20260831_145432" src="https://github.com/user-attachments/assets/4dafb859-dd63-4269-9a7e-9bbf993a2144" />
 <img width="385" height="512" alt="IMG_20260831_145438" src="https://github.com/user-attachments/assets/eb5f2581-cc4f-4b35-a82c-fd58df6e6442" />
